@@ -7,23 +7,27 @@ public class Pacientes {
     String cedula;
     int edad;
     String motivo;
-    int telefono;
+    String telefono;
     String tipo_Paciente;
     String estado;
-    String rango_Edad;
 
-    public String Rango_Edad(int edad) {
-        return edad >= 18 ? "Mayor de edad" : "Menor de edad";
-    }
     
-    public Pacientes(String nombre, String cedula, int edad, String motivo, int telefono, String tipo_Paciente, String estado) {
+    public Pacientes(String nombre, String cedula, int edad, String motivo, String telefono, String tipo_Paciente, String estado) {
         this.nombre = nombre;
         this.cedula = cedula;
         this.edad = edad;
         this.motivo = motivo;
         this.telefono = telefono;
-        this.tipo_Paciente = tipo_Paciente;
+        this.tipo_Paciente = edad_paciente();
         this.estado = estado;
+    }
+    
+    String edad_paciente(){
+        if(edad <18){
+            return tipo_Paciente = "menor";
+        }else{
+            return tipo_Paciente = "adulto";
+        }
     }
 
     public String getNombre() {
@@ -58,11 +62,11 @@ public class Pacientes {
         this.motivo = motivo;
     }
 
-    public int getTelefono() {
+    public String getTelefono() {
         return telefono;
     }
 
-    public void setTelefono(int telefono) {
+    public void setTelefono(String telefono) {
         this.telefono = telefono;
     }
 
