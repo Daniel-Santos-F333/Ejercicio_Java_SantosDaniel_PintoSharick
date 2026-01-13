@@ -1,7 +1,8 @@
 
-package javaapplication3;
+package MODELO;
 
 public class Pacientes {
+    
 
     String nombre;
     String cedula;
@@ -87,4 +88,5 @@ public class Pacientes {
     }
     
 }
+    
 
